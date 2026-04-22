@@ -1,0 +1,96 @@
+# 大きすぎるファイル（元データ）
+merged_rivers.geojson
+
+# 旧バージョンのPMTiles
+hazard_rivers.pmtiles
+hazard_rivers_z6-15.pmtiles
+
+# 大きすぎるPMTilesファイル（R2でホスト）
+hazard_rivers_z9-15.pmtiles
+hazard_rivers_z9-15_*.pmtiles
+hazard_rivers_full_nosimplify.pmtiles
+
+# ローカル開発用
+__pycache__/
+*.pyc
+
+# 旧バージョンのHTML
+suijin_monument_map.html
+suijin_monument_map.py
+test_hazard_map.html
+
+# macOS
+.DS_Store
+
+# その他
+*.mbtiles
+
+# Node.js
+node_modules/
+package-lock.json
+
+# Vite build output
+dist/
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+dem_conversion.log
+tippecanoe_fixed.log
+tippecanoe_utf8_fixed.log
+
+# 旧バージョン一式
+old_suijin_monument_map/
+
+# 大きすぎるデータディレクトリ
+latest_merged_river_not_simplify/
+DEM_ALL_XML/
+dem_geotiff/
+dem_geotiff_new/
+dem_test/
+Include_third_mesh_elevation/
+Include_third_mesh_elevation(石碑追加時に標高データ追加)/
+venv/
+rivers_geojson/
+利根川流路geojson/
+多摩川・相模川流路geojson/
+shp整理/
+もとのsuijin_monument_mapフォルダに入っていた者でGithubに登録できないもの/
+FOR_distance_from_breach/
+meiji43_breach/
+埼玉県と東京都の行政区/
+災害伝承碑との距離_計算プログラム/
+災害伝承碑との距離グラフ/
+西遷前と西遷後/
+距離計算_Numbersで/
+
+# 中間ファイル
+*.vrt
+*.cpg
+*.dbf
+*.prj
+*.shp
+*.shx
+merged_rivers_*.geojson
+merged_flood_date.*
+*.qgz
+*.qmd
+*.numbers
+*_backup_*.html
+restart_.csv
+restart_*.csv
+!restart_suijin.csv
+!restart_other.csv
+*_chrono.csv
+*_distribution.csv
+*_grouped.csv
+*_analysis.csv
+*.png
+denshouhi_all.geojson
+breach_*.geojson
+*.xml
+
+# Python scripts (開発用ツール)
+*.py
